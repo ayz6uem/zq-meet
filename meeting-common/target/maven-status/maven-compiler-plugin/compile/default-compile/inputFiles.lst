@@ -1,0 +1,10 @@
+/Users/wangz/Documents/Workspace/zq-meet/meeting-common/src/main/java/com/zq/meeting/common/config/JacksonConfig.java
+/Users/wangz/Documents/Workspace/zq-meet/meeting-common/src/main/java/com/zq/meeting/common/config/MyMetaObjectHandler.java
+/Users/wangz/Documents/Workspace/zq-meet/meeting-common/src/main/java/com/zq/meeting/common/constant/MeetingConstants.java
+/Users/wangz/Documents/Workspace/zq-meet/meeting-common/src/main/java/com/zq/meeting/common/exception/BusinessException.java
+/Users/wangz/Documents/Workspace/zq-meet/meeting-common/src/main/java/com/zq/meeting/common/exception/GlobalExceptionHandler.java
+/Users/wangz/Documents/Workspace/zq-meet/meeting-common/src/main/java/com/zq/meeting/common/result/Result.java
+/Users/wangz/Documents/Workspace/zq-meet/meeting-common/src/main/java/com/zq/meeting/common/util/CheckInCodeGenerator.java
+/Users/wangz/Documents/Workspace/zq-meet/meeting-common/src/main/java/com/zq/meeting/common/util/QRCodeGenerator.java
+/Users/wangz/Documents/Workspace/zq-meet/meeting-common/src/main/java/com/zq/meeting/common/util/RecurringDateCalculator.java
+/Users/wangz/Documents/Workspace/zq-meet/meeting-common/src/main/java/com/zq/meeting/common/util/TimeConflictChecker.java
